@@ -41,9 +41,17 @@ button {
   border-radius: 3px;
   cursor: pointer;
   transition: background-color 0.2s ease;
-  }
+}
 
 button:hover {
   background-color: #2f2f5b;
+}
+
+button.danger {
+  background-color: #a63a3a;
+}
+
+button.danger:hover {
+  background-color: #8f2f2f;
 }
 ```

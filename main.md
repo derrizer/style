@@ -18,7 +18,7 @@ Background color: accent (`#343474`)
 Text color: `#ffffff`  
 Corner radius: 3px  
 Font size: 25px  
-Padding: Vertical - 16px; Horizontal - 32
+Padding: Vertical - 16px; Horizontal - 32px
 
 #### Button: hover
 Background color: `#2f2f5b`

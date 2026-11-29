@@ -1,15 +1,15 @@
 # Style
 
 ## Colors
-| Name | HEX |
-|---|---|
-| `background` | `#fff7df` |
-| `text-primary` | `#000000` |
-| `accent` | `#343474` |
-| `danger` | `#a63a3a` |
+Background: `#fff7df`  
+Text (primary): `#000000`  
+Accent: `#343474`  
+Danger: `#a63a3a`  
 
 ## Typography
-Serif Font (Main) - `Noto Serif`
+
+### Fonts
+Serif Font (Main): `Noto Serif`
 
 ## Components
 

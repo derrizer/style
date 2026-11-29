@@ -14,7 +14,7 @@ Serif Font (Main): `Noto Serif`
 ## Components
 
 ### Button
-Background color: accent (`#343474`)  
+Background color: Accent (`#343474`)  
 Text color: `#ffffff`  
 Corner radius: 3px  
 Font size: 25px  
@@ -22,6 +22,12 @@ Padding: Vertical - 16px; Horizontal - 32px
 
 #### Button: hover
 Background color: `#2f2f5b`
+
+#### Danger button
+Background color: Danger (`#a63a3a`)
+
+#### Danger button: hover
+Background color: `#8f2f2f`
 
 #### CSS
 ```
